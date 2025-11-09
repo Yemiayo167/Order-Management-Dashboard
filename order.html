@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Management Dashboard</title>
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+    <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2 class="logo">OrderDash</h2>
+      <nav>
+        <ul>
+          <li class="active">Dashboard</li>
+          <li>Orders</li>
+          <li>Products</li>
+          <li>Customers</li>
+          <li>Reports</li>
+          <li>Settings</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header>
+        <h1>Order Management</h1>
+        <input type="search" placeholder="Search orders..." />
+      </header>
+
+      <!-- Summary Cards -->
+      <section class="cards">
+        <div class="card">
+          <h3>Total Orders</h3>
+          <p>1,245</p>
+        </div>
+        <div class="card">
+          <h3>Pending</h3>
+          <p>87</p>
+        </div>
+        <div class="card">
+          <h3>Delivered</h3>
+          <p>1,098</p>
+        </div>
+        <div class="card">
+          <h3>Cancelled</h3>
+          <p>60</p>
+        </div>
+      </section>
+
+      <!-- Orders Table -->
+      <section class="table-section">
+        <h2>Recent Orders</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Customer</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Total</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#1024</td>
+              <td>Mary Johnson</td>
+              <td>Oct 10, 2025</td>
+              <td><span class="status delivered">Delivered</span></td>
+              <td>$245.00</td>
+              <td><button class="view-btn">View</button></td>
+            </tr>
+            <tr>
+              <td>#1025</td>
+              <td>James Lee</td>
+              <td>Oct 11, 2025</td>
+              <td><span class="status pending">Pending</span></td>
+              <td>$98.00</td>
+              <td><button class="view-btn">View</button></td>
+            </tr>
+            <tr>
+              <td>#1026</td>
+              <td>Sandra Wilson</td>
+              <td>Oct 12, 2025</td>
+              <td><span class="status cancelled">Cancelled</span></td>
+              <td>$180.00</td>
+              <td><button class="view-btn">View</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
+	
+
+                            
+</body>
+</html>
